@@ -1,0 +1,27 @@
+Welcome to the laravel_doc wiki!
+
+composer create-project laravel/laravel laravel_example 
+composer create-project laravel/laravel laravel_example "8.*"
+composer create-project laravel/laravel:^8.0 laravel_example
+
+
+cd laravel_example
+
+php artisan serve
+
+
+php artisan migrate
+
+default 5 table created
+
+failed_jobs
+migrations
+password_resets
+personal_access_tokens
+users
+
+
+composer require laravel/ui
+php artisan ui bootstrap --auth
+npm install
+npm run dev
