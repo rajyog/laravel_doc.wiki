@@ -43,6 +43,8 @@ Route::resource('companies', App\Http\Controllers\CompanyCRUDController::class);
 
 make a controller name folder inside resource/view
 
+https://www.tutsmake.com/laravel-8-crud-example-tutorial/
+
 
 
 
