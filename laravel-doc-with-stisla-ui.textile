@@ -28,3 +28,12 @@ MAIL_PASSWORD=46dea276d00712
 MAIL_ENCRYPTION=tls
 
 replace in .env file
+
+Fair a one command to create controller,model,factory,database-migration,seeder,request,policy
+
+php artisan make:model Company -a
+
+create a table schema in migration table
+
+
+
