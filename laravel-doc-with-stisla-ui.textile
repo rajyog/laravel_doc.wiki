@@ -10,3 +10,21 @@ php artisan ui stisla --auth
 php artisan ui stisla
 npm install && npm run dev
 
+For forgot Password testing
+
+https://temp-mail.org/en/
+create a temp email
+
+open https://mailtrap.io/ 
+signup using temporary mail address
+
+get Fake SMTP
+
+MAIL_MAILER=smtp
+MAIL_HOST=smtp.mailtrap.io
+MAIL_PORT=2525
+MAIL_USERNAME=4fdf464a0c5521
+MAIL_PASSWORD=46dea276d00712
+MAIL_ENCRYPTION=tls
+
+replace in .env file
