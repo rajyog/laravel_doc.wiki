@@ -1,1 +1,12 @@
 This is a simple crud operation 
+
+composer create-project laravel/laravel:^8.0 laravel_example
+cd laravel_example
+php artisan serve
+php artisan migrate
+
+composer require infyomlabs/laravel-ui-stisla
+php artisan ui stisla --auth
+php artisan ui stisla
+npm install && npm run dev
+
