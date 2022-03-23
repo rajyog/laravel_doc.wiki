@@ -38,6 +38,14 @@ create a table schema in migration table
 php artisan migrate
 migrate a table to the database
 
+Put resource route in web.php file
+Route::resource('companies', App\Http\Controllers\CompanyCRUDController::class);
+
+make a controller name folder inside resource/view
+
+
+
+
 
 
 
